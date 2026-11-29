@@ -1,22 +1,29 @@
-#gallery {
-  overflow-x: auto;
-}
-
-#gallery a {
-  display: block;
-  margin-bottom: 10px;
-}
-
-#controls {
+.goods-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
   margin-top: 10px;
 }
 
-#controls button {
-  padding: 6px 14px;
-  margin-right: 6px;
-  cursor: pointer;
+.goods-card {
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
 }
 
-#controls button:disabled {
-  cursor: not-allowed;
+.goods-card img {
+  width: 100%;
+  height: auto;
+}
+
+.goods-card h4 {
+  margin: 10px 0 6px;
+  font-size: 15px;
+}
+
+.price {
+  margin: 0;
+  font-weight: bold;
+  color: #1f3a5f;
 }
