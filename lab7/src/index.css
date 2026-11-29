@@ -1,0 +1,22 @@
+#gallery {
+  overflow-x: auto;
+}
+
+#gallery a {
+  display: block;
+  margin-bottom: 10px;
+}
+
+#controls {
+  margin-top: 10px;
+}
+
+#controls button {
+  padding: 6px 14px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+#controls button:disabled {
+  cursor: not-allowed;
+}
