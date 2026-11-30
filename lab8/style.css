@@ -104,6 +104,7 @@ section {
   display: flex;
   justify-content: flex-end;
   gap: 25px;
+  margin-top: 10px;
 }
 .nav a {
   font-size: 12px;
@@ -112,6 +113,10 @@ section {
 }
 .nav a:hover {
   color: #d6a85a;
+}
+.arrow {
+  display: inline-block;
+  transform: translateY(-5px);
 }
 .burger {
   display: none;
